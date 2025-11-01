@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notas Offline</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📝 Mis Notas</h1>
+      <div class="header-buttons">
+        <input type="text" id="searchInput" placeholder="Buscar nota..." />
+        <button id="toggleTheme">🌙</button>
+      </div>
+    </header>
+
+    <section class="input-area">
+      <textarea id="noteInput" placeholder="Escribe una nota..."></textarea>
+      <button id="addNoteBtn">Guardar Nota</button>
+    </section>
+
+    <section id="notesContainer" class="notes-container"></section>
+  </div>
+
+  <footer>
+    <p>💾 Tus notas se guardan automáticamente en este dispositivo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
